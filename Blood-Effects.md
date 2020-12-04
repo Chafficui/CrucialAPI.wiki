@@ -7,7 +7,7 @@ _It is also possible to add a time limit for the effect so that it disappears af
 **example:**
 `Effects.setBlood(player, 80);`
 or
-`Effects.setBlood(player, 80, 3.5f)`
+`Effects.setBlood(player, 80, 3.5f);`
 
 ## removeBlood(Player player)
 
