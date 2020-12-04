@@ -14,7 +14,7 @@ or
 
 _Saves FileConfiguration into local file._
 
-**example**
+**example**  
 `//file should be a FileConfiguration
 Files.saveYaml(file, plugin.getDataFolder(), "lol.yml");`
 
