@@ -19,7 +19,7 @@ _Saves FileConfiguration into local file._
 Files.saveYaml(file, plugin.getDataFolder(), "lol.yml");`
 
 # Example  
-``FileConfiguration file = Files.setupYaml(getDataFolder(), "lol.yml");`  
-        `file.addDefault("hello", "1");`  
-        `file.addDefault("bye", "2");`  
-        `Files.saveYaml(file, getDataFolder(), "lol.yml");``
+  `FileConfiguration file = Files.setupYaml(getDataFolder(), "lol.yml");
+        file.addDefault("hello", "1");
+        file.addDefault("bye", "2");
+        Files.saveYaml(file, getDataFolder(), "lol.yml");`  
