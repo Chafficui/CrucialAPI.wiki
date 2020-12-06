@@ -14,6 +14,8 @@ addCustomItem(String id, String name, String material, String[] ingredients)
 `return addCustomItem("1", "birch", "BIRCH_LOG", new String[]{AIR,BIRCH_WOOD,AIR,AIR,BIRCH_WOOD,AIR,AIR,BIRCH_WOOD,AIR});`  
   
 _You can also add a lore or use your own ItemStack:_  
+addCustomItem(String id, String name, List lore, String material, String[] ingredients)  
 `return addCustomItem("1", "birch", Arrays.asList("This is birch"), "BIRCH_LOG", new String[]{AIR,BIRCH_WOOD,AIR,AIR,BIRCH_WOOD,AIR,AIR,BIRCH_WOOD,AIR});`  
 or  
+addCustomItem(String id, ItemStack stack, String[] ingredients)  
 `return addCustomItem("1", new ItemStack(Material.BIRCH_LOG), new String[]{AIR,BIRCH_WOOD,AIR,AIR,BIRCH_WOOD,AIR,AIR,BIRCH_WOOD,AIR});`  
