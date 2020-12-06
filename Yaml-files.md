@@ -18,7 +18,7 @@ _Saves FileConfiguration into local file._
 
 **example**  
 saveYaml(FileConfiguration file, File dataFolder, String path)  
-    Files.saveYaml(file, plugin.getDataFolder(), "lol.yml");    
+`Files.saveYaml(file, plugin.getDataFolder(), "lol.yml");`  
 
 # Example  
     FileConfiguration file = Files.setupYaml(getDataFolder(), "lol.yml");  
