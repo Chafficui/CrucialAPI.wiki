@@ -1,16 +1,24 @@
 # Create a custom Item
-`CrucialItem cItem = new CrucialItem();`    
-`cItem.setName("MyItem");`    
-`cItem.addLore("A basic Item");`    
-`cItem.setMaterial("DIRT");`    
+`CrucialItem item = new CrucialItem();`    
+`item.setName("MyItem");`    
+`item.addLore("A basic Item");`    
+`item.setMaterial("DIRT");`    
 `//for heads:`    
-`//cItem.setMaterial("HEAD:just_felixx");`    
-`cItem.setCrafting(new String[]{AIR, AIR, AIR, AIR, DIAMOND, AIR, AIR, AIR, AIR});`    
-`cItem.setType("STANDARD");`    
-`cItem.register();`    
+`//item.setMaterial("HEAD:just_felixx");`    
+`item.setCrafting(new String[]{AIR, AIR, AIR, AIR, DIAMOND, AIR, AIR, AIR, AIR});`    
+`item.setType("STANDARD");`    
+`item.register();`    
     
 # Get the ItemStack of a custom drug
-`cItem.get()`
+`item.get();`
 
 # Remove Item
-`cItem.delete()`
+`item.delete();`    
+**or**    
+`CItem.deleteItem(item)`
+
+# Get custom Item
+_Get one custom Item by name_    
+`CrucialItem item = CItem.getCrucialItemByName("MyItem");`    
+    
+`CrucialItem[] items = CItem.getRegisteredCrucialItems();`
