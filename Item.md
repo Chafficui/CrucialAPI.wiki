@@ -3,7 +3,7 @@ _Adds a custom item which can be crafted ingame._
 _Returns whether it was successful._  
 
 **example**  
-addCustomItem(String id, String name, String material, String[] ingredients)  
+ItemStack addCustomItem(String id, String name, String material, String[] ingredients)  
 //id => identifier to access the recipe later: "name + id".  
 //name => name of the Item  
 //material => name of the material  
@@ -28,7 +28,7 @@ _Adds a custom head which can be crafted ingame._
 _Returns whether it was successful._  
 
 **example**  
-addCustomHead(String id, String name, List<String> lore, String head, String[] ingredients)  
+ItemStack addCustomHead(String id, String name, List<String> lore, String head, String[] ingredients)  
 //id => identifier to access the recipe later: "name + id".  
 //name => name of the Item  
 //lore => Lore of the item  
