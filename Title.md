@@ -1,4 +1,4 @@
-## showText(Player player, String title, String subTitle, int seconds, int fade, int fadeOut)
+## showText
 
 _Shows text in the middle of the screen to a certain player for a certain time._
 
@@ -11,7 +11,7 @@ or
 or  
 `Interface.showText(player, "Welcome", "Please confirm you are no bot!", 40, 10, 10);`  
 
-## clearText(Player player)
+## clearText
 
 _Removes the text from the screen of a player._
 
