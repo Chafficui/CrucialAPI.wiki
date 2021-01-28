@@ -21,4 +21,5 @@
 _Get one custom Item by name_    
 `CrucialItem item = CItem.getCrucialItemByName("MyItem");`    
     
+_Get all custom Items_    
 `CrucialItem[] items = CItem.getRegisteredCrucialItems();`
