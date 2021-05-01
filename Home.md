@@ -47,6 +47,7 @@ public class Main extends JavaPlugin {
             //CrucialAPI only supports 1.16 and 1.15
             Bukkit.getPluginManager().disablePlugin(this);
         }
+        new CrucialItem("Super shovel", Material.DIAMOND_SHOVEL, "item").setCrafting(new String[]{"Air", "AIR", "AIR", "DIAMOND", "DIAMOND", "DIAMOND", "AIR", "AIR", "AIR"});
     }
 }
 ```
