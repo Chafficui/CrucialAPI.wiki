@@ -6,7 +6,7 @@ Documentation version: 1.0
 
 ## How to use
 1. Download the [latest release](https://github.com/Chafficui/CrucialAPI/releases/latest).  
-2. Import it as external library into your IDE.  
+2. Import it as external library into your IDE or use maven.  
 3. Add the following to your plugin.yml:  
 `depend: [CrucialAPI]`  
 4. To test it you have to drag and drop both your plugin and CrucialAPI into the plugin's folder on your server.
