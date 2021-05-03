@@ -55,7 +55,8 @@ public class Main extends JavaPlugin {
 You can get the latest release build here: [Stable Build](https://github.com/Chafficui/CrucialAPI/releases/latest)  
 If you want the most up-to-date builds, you can get one here: [Releases](https://github.com/Chafficui/CrucialAPI/releases)
 # Docs
-At the moment we don't really have any documentation. However, we are working hard on it!
+[Docs](https://www.javadoc.io/doc/io.github.chafficui/CrucialAPI/latest/)  
+At the moment parts of CrucialAPI are not really have any documentation. However, we are working hard on it!
 # Getting Help
 If you need help, or just want to talk with the CAPI or other Devs, you can join the [Official ChafficPlugins Discord Server](https://discord.gg/ARxYx4Z).  
 Alternatively just use the [discussions](https://github.com/Chafficui/CrucialAPI/discussions).
